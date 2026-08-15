@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about RL Spencer Roofing — a family-owned Florida Licensed contractor with 20+ years of nationwide experience, now serving Southwest Florida. Meet the team and discover our commitment to quality.",
+  alternates: { canonical: "/about" },
 };
 
 const team = [

@@ -85,6 +85,7 @@ export default function Footer() {
                 { label: "Carports", href: "/services/carports" },
                 { label: "Siding", href: "/services/siding" },
                 { label: "Gutters", href: "/services/gutters" },
+                { label: "Screening", href: "/services/screening" },
               ].map((item) => (
                 <li key={item.href}>
                   <Link href={item.href} className="text-white/70 hover:text-[#e85d04] transition-colors flex items-center gap-2">
@@ -99,13 +100,10 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-center">
           <p className="text-white/50 text-xs">
             © {new Date().getFullYear()} RL Spencer Roofing. All rights reserved.
           </p>
-          <Link href="/privacy-policy" className="text-white/50 hover:text-white/70 text-xs transition-colors">
-            Privacy Policy
-          </Link>
         </div>
       </div>
     </footer>

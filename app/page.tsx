@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "RL Spencer Roofing | Southwest Florida's Trusted Roofer",
   description:
     "Florida Licensed Roofer and Specialty Structure Contractor serving Southwest Florida. 20+ years of nationwide experience, now local to SWFL. Expert roof repair, replacement, lanai, storm shutters & more. Call (888) 507-6637.",
+  alternates: { canonical: "/" },
 };
 
 const services = [
@@ -51,6 +52,13 @@ const services = [
       "Complete exterior solutions including gutter systems and siding built for Florida's weather.",
     image: "/images/gutters.png",
     href: "/services/gutters",
+  },
+  {
+    title: "Screening",
+    description:
+      "Solar and insect screening for lanais, pool cages, and porches, installed with premium Phifer materials.",
+    image: "/images/screens.jpg",
+    href: "/services/screening",
   },
   {
     title: "Post-Hurricane Inspection",
@@ -213,6 +221,53 @@ export default function HomePage() {
         </div>
       </section>
 
+
+      {/* Solar Solutions */}
+      <section className="py-16 md:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="flex justify-center order-1 lg:order-none">
+              <div className="w-full max-w-[320px] rounded-2xl overflow-hidden shadow-2xl" style={{ aspectRatio: "9/16" }}>
+                <iframe
+                      src="https://www.youtube.com/embed/j5NJTgbxHOE"
+                  title="RL Spencer Solar Solutions"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="w-full h-full"
+                />
+              </div>
+            </div>
+            <div>
+              <span className="text-[#e85d04] text-sm font-semibold uppercase tracking-wider">Go Solar</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1a2e4a] mt-2 mb-6">
+                Cool your home with our Solar Solutions             </h2>
+              <p className="text-gray-600 leading-relaxed mb-8">
+                Pair a new roof with a solar system built for Florida&apos;s sun and storms.
+                RL Spencer designs and installs solar solutions that lower your energy
+                bills, add value to your home, and are engineered to hold up to hurricane-force
+                winds &mdash; all backed by the same trusted craftsmanship as our roofing work.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center justify-center gap-2 bg-[#e85d04] hover:bg-[#c44e03] text-white px-8 py-4 rounded-full font-semibold text-base transition-colors shadow-lg"
+                >
+                  Get a Free Solar Estimate
+                </Link>
+                <a
+                  href="tel:8885076637"
+                  className="inline-flex items-center justify-center gap-2 border-2 border-[#e85d04] text-[#e85d04] hover:bg-[#e85d04] hover:text-white px-8 py-4 rounded-full font-semibold text-base transition-colors"
+                >
+                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
+                  </svg>
+                  (888) 507-6637
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Services Section */}
       <section className="py-16 md:py-20 bg-gray-50">

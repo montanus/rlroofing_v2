@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Lanai & Screen Enclosures",
   description:
     "Custom lanai construction and professional screen enclosure repair in Southwest Florida. RL Spencer Roofing — Licensed Specialty Structure Contractor. Call (888) 507-6637.",
+  alternates: { canonical: "/services/lanai" },
 };
 
 export default function LanaiPage() {

@@ -12,6 +12,7 @@ interface ServicePageLayoutProps {
   processSteps?: { title: string; description: string }[];
   calloutTitle?: string;
   calloutText?: string;
+  topContent?: React.ReactNode;
   children?: React.ReactNode;
 }
 
@@ -26,6 +27,7 @@ export default function ServicePageLayout({
   processSteps,
   calloutTitle,
   calloutText,
+  topContent,
   children,
 }: ServicePageLayoutProps) {
   return (
@@ -46,6 +48,8 @@ export default function ServicePageLayout({
           <p className="text-white/80 mt-1 text-lg">{subtitle}</p>
         </div>
       </div>
+
+      {topContent}
 
       {/* Main Content */}
       <section className="py-14 md:py-20 bg-white">

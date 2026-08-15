@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "Blog | RL Spencer Roofing",
   description:
     "Tips, guides, and news from RL Spencer Roofing — Southwest Florida's trusted roofing and exterior contractor since 2006.",
+  alternates: { canonical: "/blog" },
 };
 
 export default function BlogPage() {

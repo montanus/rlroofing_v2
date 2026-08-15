@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Storm Shutters",
   description:
     "Professional storm shutter installation in Sarasota and Southwest Florida. Accordion, roll-down, panel, and Bahama shutters. Call RL Spencer Roofing: (888) 507-6637.",
+  alternates: { canonical: "/services/shutters" },
 };
 
 export default function ShuttersPage() {

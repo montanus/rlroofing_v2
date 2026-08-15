@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Roof Repair",
   description:
     "Professional roof repair services in Sarasota and Southwest Florida. From storm damage to leaks, RL Spencer Roofing fixes all roofing systems. Call (888) 507-6637.",
+  alternates: { canonical: "/services/roof-repair" },
 };
 
 export default function RoofRepairPage() {

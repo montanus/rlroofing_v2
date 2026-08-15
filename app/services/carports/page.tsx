@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Carports",
   description:
     "Custom carport construction in Southwest Florida. RL Spencer Roofing builds durable, attractive carports to complement your property. Licensed contractor. Call (888) 507-6637.",
+  alternates: { canonical: "/services/carports" },
 };
 
 export default function CarportsPage() {

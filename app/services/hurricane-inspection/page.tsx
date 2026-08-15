@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Pre-Scheduled Post-Hurricane Inspection | RL Spencer Roofing",
   description:
     "Sign up before hurricane season and guarantee your spot for a post-storm roof inspection. RL Spencer Roofing serves Southwest Florida — don't wait in line after the storm.",
+  alternates: { canonical: "/services/hurricane-inspection" },
 };
 
 export default function HurricaneInspectionPage() {

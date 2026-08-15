@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Contact Us",
   description:
     "Contact RL Spencer Roofing for a free estimate on roofing, lanai, storm shutters, screen enclosures, and more. Serving Southwest Florida. Call (888) 507-6637.",
+  alternates: { canonical: "/contact" },
 };
 
 const contactDetails = [

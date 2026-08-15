@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Gutters",
   description:
     "Gutter installation, repair, and replacement in Southwest Florida. Seamless aluminum gutters and gutter guards. RL Spencer Roofing. Call (888) 507-6637.",
+  alternates: { canonical: "/services/gutters" },
 };
 
 export default function GuttersPage() {
