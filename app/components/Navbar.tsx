@@ -13,6 +13,8 @@ const navLinks = [
       { label: "Roof Repair", href: "/services/roof-repair" },
       { label: "Roof Replacement", href: "/services/roof-replacement" },
       { label: "Post-Hurricane Inspection", href: "/services/hurricane-inspection" },
+      { label: "$10K Roof Grant", href: "/grant" },
+      { label: "Insurance Roof-Age Rule", href: "/roof-age-insurance" },
     ],
   },
   {
@@ -26,6 +28,7 @@ const navLinks = [
       { label: "Gutters", href: "/services/gutters" },
     ],
   },
+  { label: "Service Areas", href: "/service-areas" },
   { label: "Blog", href: "/blog" },
   { label: "Video Blog", href: "/video-blog" },
   { label: "About Us", href: "/about" },
@@ -91,13 +94,13 @@ export default function Navbar() {
 
           {/* CTA Phone */}
           <a
-            href="tel:8885076637"
+            href="tel:9412678444"
             className="hidden md:flex items-center gap-2 bg-[#e85d04] hover:bg-[#c44e03] text-white px-4 py-2 rounded-full text-sm font-semibold transition-colors shadow-md"
           >
             <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
               <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
             </svg>
-            (888) 507-6637
+            (941) 267-8444
           </a>
 
           {/* Mobile menu button */}
@@ -124,13 +127,13 @@ export default function Navbar() {
         <div className="md:hidden bg-[#0f1e30] border-t border-white/10">
           <div className="px-4 py-3 space-y-1">
             <a
-              href="tel:8885076637"
+              href="tel:9412678444"
               className="flex items-center gap-2 bg-[#e85d04] text-white px-4 py-3 rounded-lg text-sm font-semibold mb-3"
             >
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
               </svg>
-              Call (888) 507-6637
+              Call (941) 267-8444
             </a>
             {navLinks.map((link) => (
               <div key={link.label}>

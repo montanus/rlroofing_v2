@@ -4,7 +4,7 @@ import ServicePageLayout from "../../components/ServicePageLayout";
 export const metadata: Metadata = {
   title: "Roof Repair",
   description:
-    "Professional roof repair services in Sarasota and Southwest Florida. From storm damage to leaks, RL Spencer Roofing fixes all roofing systems. Call (888) 507-6637.",
+    "Professional roof repair services in Sarasota and Southwest Florida. From storm damage to leaks, RL Spencer Roofing fixes all roofing systems. Call (941) 267-8444.",
   alternates: { canonical: "/services/roof-repair" },
 };
 

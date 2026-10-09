@@ -4,7 +4,7 @@ import ServicePageLayout from "../../components/ServicePageLayout";
 export const metadata: Metadata = {
   title: "Carports",
   description:
-    "Custom carport construction in Southwest Florida. RL Spencer Roofing builds durable, attractive carports to complement your property. Licensed contractor. Call (888) 507-6637.",
+    "Custom carport construction in Southwest Florida. RL Spencer Roofing builds durable, attractive carports to complement your property. Licensed contractor. Call (941) 267-8444.",
   alternates: { canonical: "/services/carports" },
 };
 

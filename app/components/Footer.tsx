@@ -39,18 +39,12 @@ export default function Footer() {
           <div>
             <h3 className="text-white font-semibold text-base mb-4">Contact Us</h3>
             <ul className="space-y-3 text-sm">
-              <li className="flex items-start gap-3 text-white/70">
-                <svg className="w-4 h-4 mt-0.5 text-[#e85d04] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd" />
-                </svg>
-                7614 15th St E, Sarasota, FL 34243
-              </li>
               <li>
-                <a href="tel:8885076637" className="flex items-center gap-3 text-white/70 hover:text-[#e85d04] transition-colors">
+                <a href="tel:9412678444" className="flex items-center gap-3 text-white/70 hover:text-[#e85d04] transition-colors">
                   <svg className="w-4 h-4 text-[#e85d04] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                   </svg>
-                  (888) 507-6637
+                  (941) 267-8444
                 </a>
               </li>
               <li>
@@ -94,6 +88,12 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link href="/service-areas" className="text-white/70 hover:text-[#e85d04] transition-colors flex items-center gap-2">
+                  <span className="text-[#e85d04]">›</span>
+                  View All Service Areas
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

@@ -1,14 +1,10 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import { geistSans } from "./fonts";
+import { localBusinessJsonLd } from "./structured-data";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: {
@@ -36,34 +32,6 @@ export const metadata: Metadata = {
     images: [{ url: "/images/slider-1-slide-1-1770x742.jpg", width: 1770, height: 742 }],
   },
   metadataBase: new URL("https://www.rlspencerroofing.com"),
-};
-
-const localBusinessJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "RoofingContractor",
-  name: "RL Spencer Roofing",
-  url: "https://www.rlspencerroofing.com",
-  logo: "https://www.rlspencerroofing.com/images/rlspencerlogo1.png",
-  image: "https://www.rlspencerroofing.com/images/slider-1-slide-1-1770x742.jpg",
-  telephone: "+18885076637",
-  email: "office@rlspencerroofing.com",
-  description:
-    "Florida Licensed Roofer and Specialty Structure Contractor serving Southwest Florida since 2006. Expert roof repair, replacement, lanai, screen enclosures, storm shutters, carports, and more.",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "7614 15th St E",
-    addressLocality: "Sarasota",
-    addressRegion: "FL",
-    postalCode: "34243",
-    addressCountry: "US",
-  },
-  areaServed: [
-    "Sarasota County, FL",
-    "Manatee County, FL",
-    "Charlotte County, FL",
-    "Lee County, FL",
-    "Collier County, FL",
-  ],
 };
 
 export default function RootLayout({

@@ -6,7 +6,7 @@ import VideoCarousel from "./components/VideoCarousel";
 export const metadata: Metadata = {
   title: "RL Spencer Roofing | Southwest Florida's Trusted Roofer",
   description:
-    "Florida Licensed Roofer and Specialty Structure Contractor serving Southwest Florida. 20+ years of nationwide experience, now local to SWFL. Expert roof repair, replacement, lanai, storm shutters & more. Call (888) 507-6637.",
+    "Florida Licensed Roofer and Specialty Structure Contractor serving Southwest Florida. 20+ years of nationwide experience, now local to SWFL. Expert roof repair, replacement, lanai, storm shutters & more. Call (941) 267-8444.",
   alternates: { canonical: "/" },
 };
 
@@ -173,13 +173,13 @@ export default function HomePage() {
                   </svg>
                 </Link>
                 <a
-                  href="tel:8885076637"
+                  href="tel:9412678444"
                   className="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/30 text-white px-8 py-4 rounded-full font-semibold text-base transition-colors backdrop-blur-sm"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                   </svg>
-                  (888) 507-6637
+                  (941) 267-8444
                 </a>
               </div>
               {/* Trust badges */}
@@ -199,7 +199,7 @@ export default function HomePage() {
             <div className="flex justify-center">
               <VideoCarousel
                 videos={[
-                  { id: "V1b2q67WxJI", title: "RL Spencer Roofing in Action" },
+                  { id: "KTqbqtVVNZE", title: "Roof Protection" },
                 ]}
               />
             </div>
@@ -242,7 +242,7 @@ export default function HomePage() {
               <h2 className="text-3xl md:text-4xl font-bold text-[#1a2e4a] mt-2 mb-6">
                 Cool your home with our Solar Solutions             </h2>
               <p className="text-gray-600 leading-relaxed mb-8">
-                Pair a new roof with a solar system built for Florida&apos;s sun and storms.
+                Pair a new roof with our window solar system built for Florida&apos;s sun and storms.
                 RL Spencer designs and installs solar solutions that lower your energy
                 bills, add value to your home, and are engineered to hold up to hurricane-force
                 winds &mdash; all backed by the same trusted craftsmanship as our roofing work.
@@ -255,13 +255,13 @@ export default function HomePage() {
                   Get a Free Solar Estimate
                 </Link>
                 <a
-                  href="tel:8885076637"
+                  href="tel:9412678444"
                   className="inline-flex items-center justify-center gap-2 border-2 border-[#e85d04] text-[#e85d04] hover:bg-[#e85d04] hover:text-white px-8 py-4 rounded-full font-semibold text-base transition-colors"
                 >
                   <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                   </svg>
-                  (888) 507-6637
+                  (941) 267-8444
                 </a>
               </div>
             </div>
@@ -404,13 +404,13 @@ export default function HomePage() {
               Request Free Estimate
             </Link>
             <a
-              href="tel:8885076637"
+              href="tel:9412678444"
               className="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 border border-white/40 text-white px-8 py-4 rounded-full font-semibold transition-colors"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
               </svg>
-              Call (888) 507-6637
+              Call (941) 267-8444
             </a>
           </div>
         </div>
@@ -460,16 +460,41 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl font-bold text-[#1a2e4a] mb-3">Serving Southwest Florida</h2>
           <p className="text-gray-600 mb-4">
-            Proudly serving Sarasota, Manatee, Charlotte, Lee, and Collier counties.
+            Proudly serving Manatee, Sarasota, and Pinellas counties.
           </p>
-          <div className="flex flex-wrap justify-center gap-2 text-sm text-gray-500">
+          <div className="flex flex-wrap justify-center gap-2 text-sm text-gray-500 mb-6">
             {[
-              "Sarasota", "Bradenton", "Venice", "North Port", "Englewood",
-              "Port Charlotte", "Cape Coral", "Fort Myers", "Naples",
+              { name: "Bradenton", slug: "bradenton" },
+              { name: "Sarasota", slug: "sarasota" },
+              { name: "Parrish", slug: "parrish" },
+              { name: "Palmetto", slug: "palmetto" },
+              { name: "Ellenton", slug: "ellenton" },
+              { name: "Lakewood Ranch", slug: "lakewood-ranch" },
+              { name: "Venice", slug: "venice" },
+              { name: "Osprey", slug: "osprey" },
+              { name: "North Port", slug: "north-port" },
+              { name: "Englewood", slug: "englewood" },
+              { name: "St. Petersburg", slug: "st-petersburg" },
+              { name: "Ruskin", slug: "ruskin" },
             ].map((city) => (
-              <span key={city} className="px-3 py-1 bg-gray-100 rounded-full">{city}</span>
+              <Link
+                key={city.slug}
+                href={`/service-areas/${city.slug}`}
+                className="px-3 py-1 bg-gray-100 hover:bg-orange-50 hover:text-[#e85d04] rounded-full transition-colors"
+              >
+                {city.name}
+              </Link>
             ))}
           </div>
+          <Link
+            href="/service-areas"
+            className="inline-flex items-center gap-1 text-[#e85d04] font-medium text-sm hover:underline"
+          >
+            View All Service Areas
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+            </svg>
+          </Link>
         </div>
       </section>
     </>

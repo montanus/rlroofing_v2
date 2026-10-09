@@ -5,7 +5,7 @@ import ServicePageLayout from "../../components/ServicePageLayout";
 export const metadata: Metadata = {
   title: "Screening",
   description:
-    "Solar and insect screening for lanais, pool cages, and porches in Southwest Florida. Installed with premium Phifer solar screening fabric. Call RL Spencer Roofing: (888) 507-6637.",
+    "Solar and insect screening for lanais, pool cages, and porches in Southwest Florida. Installed with premium Phifer solar screening fabric. Call RL Spencer Roofing: (941) 267-8444.",
   alternates: { canonical: "/services/screening" },
 };
 
@@ -123,7 +123,7 @@ export default function ScreeningPage() {
                     Solar Solutions for Southwest Florida Homes
                   </h2>
                   <p className="text-gray-600 leading-relaxed mb-8">
-                    Pair a new roof with a solar system built for Florida&apos;s sun and storms.
+                    Pair a new roof with our window solar system built for Florida&apos;s sun and storms.
                     RL Spencer designs and installs solar solutions that lower your energy
                     bills, add value to your home, and are engineered to hold up to hurricane-force
                     winds &mdash; all backed by the same trusted craftsmanship as our roofing work.
@@ -136,13 +136,13 @@ export default function ScreeningPage() {
                       Get a Free Solar Estimate
                     </Link>
                     <a
-                      href="tel:8885076637"
+                      href="tel:9412678444"
                       className="inline-flex items-center justify-center gap-2 border-2 border-[#e85d04] text-[#e85d04] hover:bg-[#e85d04] hover:text-white px-8 py-4 rounded-full font-semibold text-base transition-colors"
                     >
                       <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
                         <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                       </svg>
-                      (888) 507-6637
+                      (941) 267-8444
                     </a>
                   </div>
                 </div>

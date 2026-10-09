@@ -5,7 +5,7 @@ import ServicePageLayout from "../../components/ServicePageLayout";
 export const metadata: Metadata = {
   title: "Lanai & Screen Enclosures",
   description:
-    "Custom lanai construction and professional screen enclosure repair in Southwest Florida. RL Spencer Roofing — Licensed Specialty Structure Contractor. Call (888) 507-6637.",
+    "Custom lanai construction and professional screen enclosure repair in Southwest Florida. RL Spencer Roofing — Licensed Specialty Structure Contractor. Call (941) 267-8444.",
   alternates: { canonical: "/services/lanai" },
 };
 

@@ -5,7 +5,7 @@ import ContactForm from "../components/ContactForm";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact RL Spencer Roofing for a free estimate on roofing, lanai, storm shutters, screen enclosures, and more. Serving Southwest Florida. Call (888) 507-6637.",
+    "Contact RL Spencer Roofing for a free estimate on roofing, lanai, storm shutters, screen enclosures, and more. Serving Southwest Florida. Call (941) 267-8444.",
   alternates: { canonical: "/contact" },
 };
 
@@ -17,8 +17,8 @@ const contactDetails = [
       </svg>
     ),
     label: "Phone",
-    value: "(888) 507-6637",
-    href: "tel:8885076637",
+    value: "(941) 267-8444",
+    href: "tel:9412678444",
   },
   {
     icon: (
@@ -31,16 +31,7 @@ const contactDetails = [
     value: "office@rlspencerroofing.com",
     href: "mailto:office@rlspencerroofing.com",
   },
-  {
-    icon: (
-      <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
-        <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd" />
-      </svg>
-    ),
-    label: "Address",
-    value: "7614 15th St E, Sarasota, FL 34243",
-    href: "https://maps.google.com/?q=7614+15th+St+E,+Sarasota,+FL+34243",
-  },
+
 ];
 
 export default function ContactPage() {
@@ -116,18 +107,7 @@ export default function ContactPage() {
               </div>
 
               {/* Map placeholder */}
-              <div className="rounded-xl overflow-hidden border border-gray-200 h-48">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3527.5!2d-82.47!3d27.38!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z7614+15th+St+E%2C+Sarasota%2C+FL+34243!5e0!3m2!1sen!2sus!4v1"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="RL Spencer Roofing Location"
-                />
-              </div>
+
             </div>
 
             {/* Contact Form */}

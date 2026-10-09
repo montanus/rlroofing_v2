@@ -4,7 +4,7 @@ import ServicePageLayout from "../../components/ServicePageLayout";
 export const metadata: Metadata = {
   title: "Roof Replacement",
   description:
-    "Complete roof replacement in Sarasota and Southwest Florida. Shingles, tile, and metal roofing systems. Licensed Florida contractor. Call RL Spencer Roofing: (888) 507-6637.",
+    "Complete roof replacement in Sarasota and Southwest Florida. Shingles, tile, and metal roofing systems. Licensed Florida contractor. Call RL Spencer Roofing: (941) 267-8444.",
   alternates: { canonical: "/services/roof-replacement" },
 };
 

@@ -20,7 +20,13 @@ const videos = [
     id: "j5NJTgbxHOE",
     title: "RL Spencer Solar Solutions",
     description:
-      "Pair a new roof with a solar system built for Florida's sun and storms. RL Spencer designs and installs solar solutions that lower your energy bills, add value to your home, and are engineered to hold up to hurricane-force winds — all backed by the same trusted craftsmanship as our roofing work.",
+      "Pair a new roof with our window solar system built for Florida's sun and storms. RL Spencer designs and installs solar solutions that lower your energy bills, add value to your home, and are engineered to hold up to hurricane-force winds — all backed by the same trusted craftsmanship as our roofing work.",
+  },
+  {
+    id: "KTqbqtVVNZE",
+    title: "Roof Protection",
+    description:
+      "A closer look at how RL Spencer Roofing protects your home, from quality materials to expert installation built for Southwest Florida's weather.",
   },
 ];
 
@@ -51,11 +57,11 @@ export default function VideoBlogPage() {
       {/* Video Grid */}
       <section className="py-16 md:py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-3xl mx-auto">
+          <div className="flex flex-wrap justify-center gap-8 max-w-3xl mx-auto">
             {videos.map((video) => (
               <div
                 key={video.id}
-                className="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 p-6 flex flex-col items-center"
+                className="w-full sm:w-[calc(50%-1rem)] bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 p-6 flex flex-col items-center"
               >
                 <div
                   className="w-full max-w-[320px] rounded-2xl overflow-hidden shadow-2xl mb-5"

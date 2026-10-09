@@ -4,7 +4,7 @@ import ServicePageLayout from "../../components/ServicePageLayout";
 export const metadata: Metadata = {
   title: "Siding Installation & Repair",
   description:
-    "Professional siding installation, repair, and replacement in Southwest Florida. Durable materials for Florida's climate. RL Spencer Roofing. Call (888) 507-6637.",
+    "Professional siding installation, repair, and replacement in Southwest Florida. Durable materials for Florida's climate. RL Spencer Roofing. Call (941) 267-8444.",
   alternates: { canonical: "/services/siding" },
 };
 

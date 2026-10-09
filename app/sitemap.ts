@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { posts } from "./blog/posts";
+import { locations } from "./service-areas/locations";
 
 const baseUrl = "https://www.rlspencerroofing.com";
 
@@ -42,10 +43,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.5,
     },
+    {
+      url: `${baseUrl}/grant`,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/roof-age-insurance`,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/service-areas`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     ...services.map((slug) => ({
       url: `${baseUrl}/services/${slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    ...locations.map((location) => ({
+      url: `${baseUrl}/service-areas/${location.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: location.type === "county" ? 0.7 : 0.6,
     })),
     ...posts.map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,

@@ -21,13 +21,25 @@ type FormState = {
   message: string;
 };
 
-export default function ContactForm() {
+type ContactFormProps = {
+  heading?: string;
+  subheading?: string;
+  defaultService?: string;
+  defaultMessage?: string;
+};
+
+export default function ContactForm({
+  heading = "Request a Free Estimate",
+  subheading = "Fill out the form below and we'll contact you to schedule your free estimate.",
+  defaultService = "",
+  defaultMessage = "",
+}: ContactFormProps) {
   const [form, setForm] = useState<FormState>({
     name: "",
     email: "",
     phone: "",
-    service: "",
-    message: "",
+    service: defaultService,
+    message: defaultMessage,
   });
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
 
@@ -48,7 +60,7 @@ export default function ContactForm() {
       });
       if (res.ok) {
         setStatus("success");
-        setForm({ name: "", email: "", phone: "", service: "", message: "" });
+        setForm({ name: "", email: "", phone: "", service: defaultService, message: defaultMessage });
       } else {
         setStatus("error");
       }
@@ -81,10 +93,8 @@ export default function ContactForm() {
 
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-7 md:p-10">
-      <h2 className="text-2xl font-bold text-[#1a2e4a] mb-2">Request a Free Estimate</h2>
-      <p className="text-gray-500 text-sm mb-7">
-        Fill out the form below and we&apos;ll contact you to schedule your free estimate.
-      </p>
+      <h2 className="text-2xl font-bold text-[#1a2e4a] mb-2">{heading}</h2>
+      <p className="text-gray-500 text-sm mb-7">{subheading}</p>
       <form onSubmit={handleSubmit} className="space-y-5">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
@@ -170,7 +180,7 @@ export default function ContactForm() {
 
         {status === "error" && (
           <p className="text-red-600 text-sm bg-red-50 rounded-lg px-4 py-3">
-            Something went wrong. Please try again or call us at (888) 507-6637.
+            Something went wrong. Please try again or call us at (941) 267-8444.
           </p>
         )}
 

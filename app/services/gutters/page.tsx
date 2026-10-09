@@ -4,7 +4,7 @@ import ServicePageLayout from "../../components/ServicePageLayout";
 export const metadata: Metadata = {
   title: "Gutters",
   description:
-    "Gutter installation, repair, and replacement in Southwest Florida. Seamless aluminum gutters and gutter guards. RL Spencer Roofing. Call (888) 507-6637.",
+    "Gutter installation, repair, and replacement in Southwest Florida. Seamless aluminum gutters and gutter guards. RL Spencer Roofing. Call (941) 267-8444.",
   alternates: { canonical: "/services/gutters" },
 };
 
